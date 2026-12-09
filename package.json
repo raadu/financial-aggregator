@@ -14,7 +14,7 @@
     "bcryptjs": "^2.4.3",
     "body-parser": "^1.20.9",
     "connect-flash": "^0.1.1",
-    "cookie-parser": "^1.4.1",
+    "cookie-parser": "^1.4.7",
     "express": "^4.22.3",
     "express-handlebars": "^5.3.1",
     "express-messages": "^1.0.1",
